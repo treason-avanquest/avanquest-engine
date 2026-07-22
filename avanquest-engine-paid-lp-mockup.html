@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Avanquest Engine — Paid Search LP Mockup</title>
+<title>Avanquest Engine — Paid Search LP Mockup v2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -13,8 +13,7 @@
     --navy:#202a45; --navy-2:#2e3644; --ink:#202a45; --grey:#565656; --grey-2:#696969;
     --tint:#f5f7ff; --tint-2:#daedfb; --bg-light:#f5f5f5; --line:#e2e2e2;
     --green:#6cc04a; --white:#fff;
-    --code-bg:#0d1420; --code-line:#1c2740;
-    --radius:12px; --maxw:1180px;
+    --code-bg:#0d1420; --radius:12px; --maxw:1180px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -33,38 +32,46 @@
   .pill{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:600;color:var(--navy);font-size:13px}
 
   /* ---------- Hero ---------- */
-  .hero{position:relative;overflow:hidden;background:
-      radial-gradient(900px 520px at 78% 30%, rgba(20,110,130,.55), transparent 60%),
-      radial-gradient(700px 500px at 60% 80%, rgba(56,96,190,.30), transparent 60%),
-      linear-gradient(135deg,#0a1020 0%, #16233a 55%, #101b2e 100%);
-    color:#fff}
-  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;padding-top:70px;padding-bottom:78px;align-items:center}
+  .hero{position:relative;overflow:hidden;color:#fff;background:
+      radial-gradient(900px 520px at 78% 26%, rgba(20,110,130,.55), transparent 60%),
+      radial-gradient(700px 500px at 62% 88%, rgba(56,96,190,.30), transparent 60%),
+      linear-gradient(135deg,#0a1020 0%, #16233a 55%, #101b2e 100%)}
+  .hero .wrap{padding-top:60px;padding-bottom:56px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:start}
   .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#8fd0ff;border:1px solid rgba(143,208,255,.35);border-radius:999px;padding:6px 13px;background:rgba(0,104,223,.12)}
-  h1{font-size:clamp(34px,4.4vw,56px);line-height:1.06;font-weight:800;letter-spacing:-.01em;margin:22px 0 18px}
+  h1{font-size:clamp(33px,4.2vw,54px);line-height:1.06;font-weight:800;letter-spacing:-.01em;margin:20px 0 16px}
   .hero p.lead{font-size:18px;color:#c8d3e6;max-width:520px;font-weight:300}
-  .trust-micro{margin-top:18px;font-size:13.5px;color:#8ea3c4;font-weight:400}
-  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+  .trust-micro{margin-top:16px;font-size:13.5px;color:#8ea3c4}
+  /* code above the fold */
+  .hero-code{margin-top:22px;background:rgba(6,12,24,.66);border:1px solid rgba(143,180,255,.16);border-radius:10px;padding:14px 16px;font-family:'JetBrains Mono',monospace;font-size:12.5px;line-height:1.7;color:#c9d3e0;max-width:520px;overflow-x:auto}
+  .hero-code .c-com{color:#6cc04a}.hero-code .c-str{color:#e0955e}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:40px}
   .chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#dbe6f7;border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:500}
   .chip i{width:7px;height:7px;border-radius:50%;background:var(--blue);display:inline-block}
   .chip:nth-child(2) i{background:#8b5cf6}.chip:nth-child(3) i{background:var(--green)}
   .chip:nth-child(4) i{background:#f5a623}.chip:nth-child(5) i{background:#0090ff}.chip:nth-child(6) i{background:#e0955e}
 
-  /* ---------- Form card (the money element) ---------- */
-  .card{background:#fff;border-radius:16px;box-shadow:0 24px 60px rgba(5,12,30,.45);padding:30px 30px 26px;color:var(--ink)}
+  /* ---------- Form card (money element) ---------- */
+  .card{background:#fff;border-radius:16px;box-shadow:0 24px 60px rgba(5,12,30,.45);padding:28px 28px 24px;color:var(--ink)}
   .card h2{font-size:22px;font-weight:700}
   .card .free{font-size:13.5px;color:var(--grey);margin-top:4px}
-  .sso{display:flex;gap:10px;margin-top:20px}
+  .card .price-line{font-size:12.5px;color:var(--grey-2);margin-top:8px}
+  .card .price-line a{color:var(--blue-2);text-decoration:underline}
+  .sso{display:flex;gap:10px;margin-top:18px}
   .sso button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px;font-family:inherit;font-size:14px;font-weight:600;color:var(--navy);cursor:pointer}
   .sso button:hover{background:var(--tint)}
   .sso svg{width:17px;height:17px}
-  .divider{display:flex;align-items:center;gap:12px;color:#a3a3a3;font-size:12.5px;margin:18px 0 6px}
+  .divider{display:flex;align-items:center;gap:12px;color:#a3a3a3;font-size:12.5px;margin:16px 0 4px}
   .divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--line)}
-  label{display:block;font-size:13px;font-weight:600;color:var(--navy);margin:14px 0 6px}
+  label{display:block;font-size:13px;font-weight:600;color:var(--navy);margin:13px 0 6px}
   input,select{width:100%;border:1px solid #d3d8e0;border-radius:10px;padding:12px 13px;font-family:inherit;font-size:14.5px;color:var(--ink);background:#fff}
   input:focus,select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(0,104,223,.15)}
-  .btn-primary{width:100%;margin-top:20px;background:var(--blue);color:#fff;border:none;border-radius:10px;padding:14px;font-family:inherit;font-size:15.5px;font-weight:600;cursor:pointer;transition:background .15s}
+  .btn-primary{width:100%;margin-top:18px;background:var(--blue);color:#fff;border:none;border-radius:10px;padding:14px;font-family:inherit;font-size:15.5px;font-weight:600;cursor:pointer;transition:background .15s}
   .btn-primary:hover{background:var(--blue-hover)}
-  .postcta{font-size:12.5px;color:var(--grey);margin-top:12px;line-height:1.5}
+  .postcta{font-size:12.5px;color:var(--grey);margin-top:11px;line-height:1.5}
+  /* data-handling trust point, promoted out of fine print */
+  .data-trust{display:flex;gap:9px;align-items:flex-start;margin-top:14px;padding:11px 12px;background:var(--tint);border:1px solid #e4ecff;border-radius:10px;font-size:12px;color:var(--navy-2);line-height:1.5}
+  .data-trust svg{width:16px;height:16px;flex:none;color:var(--blue);margin-top:1px}
   .consent{display:flex;gap:8px;align-items:flex-start;margin-top:12px;font-size:11.5px;color:var(--grey-2)}
   .consent input{width:auto;margin-top:2px}
   .legal{font-size:11px;color:#9a9a9a;margin-top:10px}
@@ -80,23 +87,26 @@
 
   /* ---------- Proof strip ---------- */
   .proof{background:var(--navy)}
-  .proof .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 30px;padding:20px 28px;color:#c8d3e6;font-size:13.5px;font-weight:500}
+  .proof .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 26px;padding:20px 28px;color:#c8d3e6;font-size:13.5px;font-weight:500}
   .proof .badge{display:inline-flex;align-items:center;gap:8px}
   .proof .badge b{color:#fff;font-weight:600}
   .proof .dot{color:#43506e}
 
-  /* ---------- Capabilities ---------- */
-  .section{padding:66px 0}
+  /* ---------- Section base ---------- */
+  .section{padding:64px 0}
   .section h3{font-size:clamp(24px,3vw,32px);font-weight:700;text-align:center;letter-spacing:-.01em}
   .section .sub{text-align:center;color:var(--grey);max-width:560px;margin:12px auto 0;font-weight:300}
+
+  /* Capabilities */
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
   .feat{border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:box-shadow .15s,transform .15s}
   .feat:hover{box-shadow:0 12px 30px rgba(20,40,80,.09);transform:translateY(-2px)}
-  .feat .ic{width:38px;height:38px;border-radius:9px;background:var(--tint-2);display:flex;align-items:center;justify-content:center;font-size:19px}
+  .feat .ic{width:40px;height:40px;border-radius:10px;background:var(--tint-2);display:flex;align-items:center;justify-content:center;color:var(--blue)}
+  .feat .ic svg{width:22px;height:22px}
   .feat h4{font-size:16px;font-weight:600;margin:14px 0 6px}
   .feat p{font-size:13.5px;color:var(--grey)}
 
-  /* ---------- Code proof ---------- */
+  /* Code proof (language breadth) */
   .code-wrap{max-width:900px;margin:44px auto 0;background:var(--code-bg);border-radius:14px;overflow:hidden;box-shadow:0 20px 50px rgba(10,20,45,.35)}
   .code-tabs{display:flex;gap:2px;background:#0a111c;padding:0 8px}
   .code-tabs span{padding:12px 16px;font-size:12.5px;color:#7c8aa6;font-family:'JetBrains Mono',monospace;border-bottom:2px solid transparent}
@@ -104,25 +114,35 @@
   pre{margin:0;padding:22px 24px;font-family:'JetBrains Mono',monospace;font-size:13px;line-height:1.7;color:#c9d3e0;overflow-x:auto}
   .c-com{color:#6cc04a}.c-kw{color:#4aa3ff}.c-str{color:#e0955e}.c-fn{color:#c792ea}.c-key{color:#8fd0ff}
 
-  /* ---------- Secondary CTA ---------- */
-  .cta-band{background:linear-gradient(120deg,#0a1020,#16314a);color:#fff;text-align:center;padding:56px 28px}
+  /* FAQ (#5) */
+  .faq{background:var(--bg-light)}
+  .faq-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 40px;margin-top:40px;max-width:900px;margin-left:auto;margin-right:auto}
+  .qa h4{font-size:15.5px;font-weight:600;color:var(--navy);margin-bottom:6px}
+  .qa p{font-size:13.5px;color:var(--grey);line-height:1.55}
+  .qa a{color:var(--blue-2);text-decoration:underline}
+
+  /* Secondary CTA */
+  .cta-band{background:linear-gradient(120deg,#0a1020,#16314a);color:#fff;text-align:center;padding:54px 28px}
   .cta-band h3{font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.01em}
   .cta-band p{color:#bcd0ea;margin-top:10px;font-weight:300}
-  .btn-cta{display:inline-block;margin-top:24px;background:var(--blue);color:#fff;border-radius:10px;padding:15px 30px;font-weight:600;font-size:16px}
+  .cta-band .price-note{font-size:12.5px;color:#8ea3c4;margin-top:8px}
+  .cta-band .price-note a{color:#9fc4ff;text-decoration:underline}
+  .btn-cta{display:inline-block;margin-top:22px;background:var(--blue);color:#fff;border-radius:10px;padding:15px 30px;font-weight:600;font-size:16px}
   .btn-cta:hover{background:var(--blue-hover)}
 
   footer{background:#0a1020;color:#7c8aa6;font-size:12.5px;padding:26px 28px;text-align:center}
 
   @media (max-width:900px){
-    .hero .wrap{grid-template-columns:1fr;gap:34px;padding-top:44px;padding-bottom:52px}
-    .steps .wrap,.grid{grid-template-columns:1fr}
-    .card{order:-1}
+    /* #6: on mobile, headline + value show BEFORE the form (natural source order, no reorder) */
+    .hero-grid{grid-template-columns:1fr;gap:30px}
+    .steps .wrap,.grid,.faq-grid{grid-template-columns:1fr}
+    .chips{margin-top:30px}
   }
 </style>
 </head>
 <body>
 
-<!-- NAV: deliberately stripped for a paid LP — no menu links that would let a converting visitor leave -->
+<!-- NAV: deliberately stripped for a paid LP -->
 <header>
   <div class="wrap nav">
     <div class="brand"><span class="logo"></span>Avanquest <span class="sub">| Developer</span></div>
@@ -136,60 +156,79 @@
 <!-- HERO -->
 <section class="hero">
   <div class="wrap">
-    <div>
-      <span class="eyebrow">PDF &amp; OCR · API + SDK</span>
-      <h1>Stop building document infrastructure. <span class="accent">Start shipping.</span></h1>
-      <p class="lead">OCR, conversion, data extraction, and PDF manipulation through one API and SDK. Get a key and make your first call in minutes — no infrastructure to build.</p>
-      <p class="trust-micro">The engine behind <b style="color:#dbe6f7">1 billion documents a month</b>. Now it's yours.</p>
-      <div class="chips">
-        <span class="chip"><i></i>OCR</span>
-        <span class="chip"><i></i>PDF → JSON</span>
-        <span class="chip"><i></i>Convert (Word / Excel / HTML)</span>
-        <span class="chip"><i></i>Merge &amp; split</span>
-        <span class="chip"><i></i>Compress</span>
-        <span class="chip"><i></i>Extract data</span>
+    <div class="hero-grid">
+      <!-- LEFT: headline + value + code proof above the fold (#2) -->
+      <div class="hero-left">
+        <span class="eyebrow">PDF &amp; OCR · API + SDK</span>
+        <h1>Stop building document infrastructure. <span class="accent">Start shipping.</span></h1>
+        <p class="lead">OCR, conversion, data extraction, and PDF manipulation through one API and SDK. Get a key and make your first call in minutes — no infrastructure to build.</p>
+        <p class="trust-micro">The engine behind <b style="color:#dbe6f7">1 billion documents a month</b>. Now it's yours.</p>
+        <div class="hero-code">
+<span class="c-com"># One call — OCR a document</span>
+curl -X POST <span class="c-str">.../v1/ocr</span> \
+  -H <span class="c-str">"Authorization: Bearer $KEY"</span> \
+  -F <span class="c-str">"file=@invoice.pdf"</span>
+        </div>
+      </div>
+
+      <!-- RIGHT: form card -->
+      <div class="card" id="form">
+        <h2>Get your free API key</h2>
+        <div class="free">2,500 free API calls · no credit card</div>
+        <div class="price-line">Free to start. Paid plans from $6,000/yr — <a href="#" target="_blank" rel="noopener">see pricing</a>.</div>
+
+        <div class="sso">
+          <button type="button">
+            <svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.5 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.9a5 5 0 0 1-2.2 3.3v2.7h3.5c2-1.9 3.3-4.7 3.3-7.9z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.5-2.7c-1 .7-2.3 1-3.8 1-2.9 0-5.4-2-6.3-4.6H2v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.7 14c-.2-.7-.4-1.4-.4-2s.2-1.3.4-2V7.2H2A11 11 0 0 0 2 17z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3 .6 4.2 1.7l3.1-3.1A11 11 0 0 0 2 7.2L5.7 10c.9-2.6 3.4-4.6 6.3-4.6z"/></svg>
+            Google
+          </button>
+          <button type="button">
+            <svg viewBox="0 0 24 24"><path fill="#181717" d="M12 2A10 10 0 0 0 8.8 21.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.6 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+            GitHub
+          </button>
+        </div>
+        <div class="divider">or sign up with email</div>
+
+        <label for="email">Work email</label>
+        <input id="email" type="email" placeholder="you@company.com">
+
+        <label for="pw">Password</label>
+        <input id="pw" type="password" placeholder="Create a password">
+
+        <label for="uc">What are you building?</label>
+        <select id="uc">
+          <option value="" disabled selected>Select one</option>
+          <option>Document conversion (Word / Excel / HTML)</option>
+          <option>OCR / text recognition</option>
+          <option>Data extraction (PDF → JSON)</option>
+          <option>PDF manipulation (merge, split, compress)</option>
+          <option>Embedding a viewer / editor</option>
+          <option>AI assistant / agent workflow</option>
+          <option>Other</option>
+        </select>
+
+        <button class="btn-primary" type="button">Create my API key →</button>
+        <p class="postcta">You'll confirm your email, then land in your dashboard with a live key ready for your first call.</p>
+
+        <!-- #3: data handling promoted to a visible reassurance -->
+        <div class="data-trust">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <span>Your files are processed over HTTPS and <b>deleted 10 minutes after processing</b> — never stored, never used for training.</span>
+        </div>
+
+        <label class="consent"><input type="checkbox"> Email me product updates and developer tips. <span style="color:#bbb">(optional)</span></label>
+        <p class="legal">By creating a key you agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
       </div>
     </div>
 
-    <!-- FORM CARD -->
-    <div class="card" id="form">
-      <h2>Get your free API key</h2>
-      <div class="free">2,500 free API calls · no credit card</div>
-
-      <div class="sso">
-        <button type="button">
-          <svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.5 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.9a5 5 0 0 1-2.2 3.3v2.7h3.5c2-1.9 3.3-4.7 3.3-7.9z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.5-2.7c-1 .7-2.3 1-3.8 1-2.9 0-5.4-2-6.3-4.6H2v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.7 14c-.2-.7-.4-1.4-.4-2s.2-1.3.4-2V7.2H2A11 11 0 0 0 2 17z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3 .6 4.2 1.7l3.1-3.1A11 11 0 0 0 2 7.2L5.7 10c.9-2.6 3.4-4.6 6.3-4.6z"/></svg>
-          Google
-        </button>
-        <button type="button">
-          <svg viewBox="0 0 24 24"><path fill="#181717" d="M12 2A10 10 0 0 0 8.8 21.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.300-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.6 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
-          GitHub
-        </button>
-      </div>
-      <div class="divider">or sign up with email</div>
-
-      <label for="email">Work email</label>
-      <input id="email" type="email" placeholder="you@company.com">
-
-      <label for="pw">Password</label>
-      <input id="pw" type="password" placeholder="Create a password">
-
-      <label for="uc">What are you building?</label>
-      <select id="uc">
-        <option value="" disabled selected>Select one</option>
-        <option>Document conversion (Word / Excel / HTML)</option>
-        <option>OCR / text recognition</option>
-        <option>Data extraction (PDF → JSON)</option>
-        <option>PDF manipulation (merge, split, compress)</option>
-        <option>Embedding a viewer / editor</option>
-        <option>AI assistant / agent workflow</option>
-        <option>Other</option>
-      </select>
-
-      <button class="btn-primary" type="button">Create my API key →</button>
-      <p class="postcta">You'll confirm your email, then land in your dashboard with a live key ready for your first call.</p>
-      <label class="consent"><input type="checkbox"> Email me product updates and developer tips. <span style="color:#bbb">(optional)</span></label>
-      <p class="legal">By creating a key you agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
+    <!-- capability chips as a full-width strip (keyword presence per ad group) -->
+    <div class="chips">
+      <span class="chip"><i></i>OCR</span>
+      <span class="chip"><i></i>PDF → JSON</span>
+      <span class="chip"><i></i>Convert (Word / Excel / HTML)</span>
+      <span class="chip"><i></i>Merge &amp; split</span>
+      <span class="chip"><i></i>Compress</span>
+      <span class="chip"><i></i>Extract data</span>
     </div>
   </div>
 </section>
@@ -203,7 +242,7 @@
   </div>
 </section>
 
-<!-- PROOF STRIP -->
+<!-- PROOF STRIP  (TICKET FLAG: confirm certifications are current & substantiated before go-live) -->
 <section class="proof">
   <div class="wrap">
     <span class="badge"><b>1B+</b> documents / month</span><span class="dot">•</span>
@@ -211,29 +250,45 @@
     <span class="badge">ISO 27001</span><span class="dot">•</span>
     <span class="badge">SOC 2</span><span class="dot">•</span>
     <span class="badge">HIPAA</span><span class="dot">•</span>
-    <span class="badge">GDPR</span><span class="dot">•</span>
-    <span class="badge">Files deleted after <b>10 min</b></span>
+    <span class="badge">GDPR</span>
   </div>
 </section>
 
-<!-- CAPABILITIES (message-match to the harvestable ad groups) -->
+<!-- CAPABILITIES -->
 <section class="section">
   <div class="wrap">
     <h3>One API for the whole document pipeline</h3>
     <p class="sub">The tasks developers actually search for — each a single call, each with an SDK if you'd rather run it in your own stack.</p>
     <div class="grid">
-      <div class="feat"><div class="ic">🔎</div><h4>OCR</h4><p>Turn scanned PDFs and images into searchable, structured text.</p></div>
-      <div class="feat"><div class="ic">🧾</div><h4>Extract to JSON</h4><p>Pull invoices, contracts, and form fields straight into structured data.</p></div>
-      <div class="feat"><div class="ic">🔄</div><h4>Convert</h4><p>PDF ↔ Word, Excel, HTML, PowerPoint, and image formats.</p></div>
-      <div class="feat"><div class="ic">🗜️</div><h4>Compress</h4><p>Shrink file size for storage and transfer without quality loss.</p></div>
-      <div class="feat"><div class="ic">✂️</div><h4>Merge &amp; split</h4><p>Combine, reorder, and split documents programmatically.</p></div>
-      <div class="feat"><div class="ic">✍️</div><h4>Edit &amp; annotate</h4><p>Fill forms, add signatures, watermarks, and protect PDFs.</p></div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M20 8V6a2 2 0 0 0-2-2h-2M4 16v2a2 2 0 0 0 2 2h2M20 16v2a2 2 0 0 1-2 2h-2"/><line x1="4" y1="12" x2="20" y2="12"/></svg></div>
+        <h4>OCR</h4><p>Turn scanned PDFs and images into searchable, structured text.</p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H7a2 2 0 0 0-2 2v3a2 2 0 0 1-2 2 2 2 0 0 1 2 2v3a2 2 0 0 0 2 2h1M16 4h1a2 2 0 0 1 2 2v3a2 2 0 0 0 2 2 2 2 0 0 0-2 2v3a2 2 0 0 1-2 2h-1"/></svg></div>
+        <h4>Extract to JSON</h4><p>Pull invoices, contracts, and form fields straight into structured data.</p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12M13 6l3 3-3 3"/><path d="M20 15H8M11 12l-3 3 3 3"/></svg></div>
+        <h4>Convert</h4><p>PDF ↔ Word, Excel, HTML, PowerPoint, and image formats.</p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4v4H5M15 4v4h4M9 20v-4H5M15 20v-4h4"/></svg></div>
+        <h4>Compress</h4><p>Shrink file size for storage and transfer without quality loss.</p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M8.2 6.4h3.8a4 4 0 0 1 4 4M8.2 17.6h3.8a4 4 0 0 0 4-4"/></svg></div>
+        <h4>Merge &amp; split</h4><p>Combine, reorder, and split documents programmatically.</p>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+        <h4>Edit &amp; annotate</h4><p>Fill forms, add signatures, watermarks, and protect PDFs.</p>
+      </div>
     </div>
 
-    <!-- CODE PROOF -->
     <div class="code-wrap">
       <div class="code-tabs"><span class="on">cURL</span><span>.NET</span><span>Python</span><span>Node</span></div>
-<pre><span class="c-com"># Run OCR on a document — one call</span>
+<pre><span class="c-com"># Run OCR on a document — one call. (Endpoint below is illustrative.)</span>
 curl -X POST <span class="c-str">https://api.developers.avanquest.com/v1/ocr</span> \
   -H <span class="c-str">"Authorization: Bearer $AVQ_API_KEY"</span> \
   -F <span class="c-str">"file=@invoice.pdf"</span>
@@ -248,15 +303,31 @@ curl -X POST <span class="c-str">https://api.developers.avanquest.com/v1/ocr</sp
   </div>
 </section>
 
+<!-- FAQ (#5) -->
+<section class="section faq">
+  <div class="wrap">
+    <h3>Developer questions, answered</h3>
+    <div class="faq-grid">
+      <div class="qa"><h4>Which languages and platforms?</h4><p>A REST API you can call from any language, plus native SDKs for .NET, Java, Python, and C#. Web SDK and Web Viewer for in-browser use.</p></div>
+      <div class="qa"><h4>What's in the free trial?</h4><p>2,500 API calls, no credit card, and every feature included — the same capabilities as paid plans, just capped on volume.</p></div>
+      <div class="qa"><h4>Cloud API or Client SDK?</h4><p>Run it in our cloud with a single call, or embed the SDK directly in your own stack or on-prem environment. Same features, your choice of where it runs.</p></div>
+      <div class="qa"><h4>Where does my data go?</h4><p>Files are sent over HTTPS, processed, and deleted 10 minutes after processing. They're never stored long-term or used to train anything.</p></div>
+      <div class="qa"><h4>How do I move to production?</h4><p>Keep the same key and upgrade when you're ready. Paid plans start at $6,000/yr; volume and SLA scale from there. <a href="#" target="_blank" rel="noopener">See pricing</a>.</p></div>
+      <div class="qa"><h4>How fast is first call to result?</h4><p>Create a key, confirm your email, and you're calling the API in minutes — no infrastructure, no sales call, no waiting on approval.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- SECONDARY CTA -->
 <section class="cta-band">
   <h3>Start with 2,500 free API calls</h3>
   <p>No credit card. Your key is live the moment you verify your email.</p>
+  <p class="price-note">Paid plans from $6,000/yr — <a href="#" target="_blank" rel="noopener">see pricing</a>.</p>
   <a href="#form" class="btn-cta">Get your API key →</a>
 </section>
 
 <footer>
-  Mockup — Avanquest Engine paid-search landing page · brand-matched to developers.avanquest.com · not a live page
+  Mockup v2 — Avanquest Engine paid-search landing page · brand-matched to developers.avanquest.com · not a live page
 </footer>
 
 </body>
