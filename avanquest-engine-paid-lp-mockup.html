@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Avanquest Engine — Paid Search LP Mockup v2</title>
+<title>Avanquest Engine — Paid Search LP Mockup v3</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -22,7 +22,7 @@
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
   .accent{color:var(--blue)}
 
-  /* ---------- Stripped nav (LP: exits removed on purpose) ---------- */
+  /* ---------- Stripped nav ---------- */
   header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
   .nav{display:flex;align-items:center;justify-content:space-between;height:66px}
   .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;color:var(--navy)}
@@ -42,7 +42,6 @@
   h1{font-size:clamp(33px,4.2vw,54px);line-height:1.06;font-weight:800;letter-spacing:-.01em;margin:20px 0 16px}
   .hero p.lead{font-size:18px;color:#c8d3e6;max-width:520px;font-weight:300}
   .trust-micro{margin-top:16px;font-size:13.5px;color:#8ea3c4}
-  /* code above the fold */
   .hero-code{margin-top:22px;background:rgba(6,12,24,.66);border:1px solid rgba(143,180,255,.16);border-radius:10px;padding:14px 16px;font-family:'JetBrains Mono',monospace;font-size:12.5px;line-height:1.7;color:#c9d3e0;max-width:520px;overflow-x:auto}
   .hero-code .c-com{color:#6cc04a}.hero-code .c-str{color:#e0955e}
   .chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:40px}
@@ -51,12 +50,11 @@
   .chip:nth-child(2) i{background:#8b5cf6}.chip:nth-child(3) i{background:var(--green)}
   .chip:nth-child(4) i{background:#f5a623}.chip:nth-child(5) i{background:#0090ff}.chip:nth-child(6) i{background:#e0955e}
 
-  /* ---------- Form card (money element) ---------- */
+  /* ---------- Form card ---------- */
   .card{background:#fff;border-radius:16px;box-shadow:0 24px 60px rgba(5,12,30,.45);padding:28px 28px 24px;color:var(--ink)}
   .card h2{font-size:22px;font-weight:700}
   .card .free{font-size:13.5px;color:var(--grey);margin-top:4px}
   .card .price-line{font-size:12.5px;color:var(--grey-2);margin-top:8px}
-  .card .price-line a{color:var(--blue-2);text-decoration:underline}
   .sso{display:flex;gap:10px;margin-top:18px}
   .sso button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px;font-family:inherit;font-size:14px;font-weight:600;color:var(--navy);cursor:pointer}
   .sso button:hover{background:var(--tint)}
@@ -69,7 +67,6 @@
   .btn-primary{width:100%;margin-top:18px;background:var(--blue);color:#fff;border:none;border-radius:10px;padding:14px;font-family:inherit;font-size:15.5px;font-weight:600;cursor:pointer;transition:background .15s}
   .btn-primary:hover{background:var(--blue-hover)}
   .postcta{font-size:12.5px;color:var(--grey);margin-top:11px;line-height:1.5}
-  /* data-handling trust point, promoted out of fine print */
   .data-trust{display:flex;gap:9px;align-items:flex-start;margin-top:14px;padding:11px 12px;background:var(--tint);border:1px solid #e4ecff;border-radius:10px;font-size:12px;color:var(--navy-2);line-height:1.5}
   .data-trust svg{width:16px;height:16px;flex:none;color:var(--blue);margin-top:1px}
   .consent{display:flex;gap:8px;align-items:flex-start;margin-top:12px;font-size:11.5px;color:var(--grey-2)}
@@ -77,25 +74,21 @@
   .legal{font-size:11px;color:#9a9a9a;margin-top:10px}
   .legal a{color:var(--blue-2);text-decoration:underline}
 
-  /* ---------- How it works ---------- */
-  .steps{background:var(--tint);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .steps .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;padding:34px 28px}
-  .step{display:flex;gap:14px;align-items:flex-start}
-  .step .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
-  .step h4{font-size:15px;font-weight:600}
-  .step p{font-size:13.5px;color:var(--grey)}
-
-  /* ---------- Proof strip ---------- */
-  .proof{background:var(--navy)}
-  .proof .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 26px;padding:20px 28px;color:#c8d3e6;font-size:13.5px;font-weight:500}
-  .proof .badge{display:inline-flex;align-items:center;gap:8px}
-  .proof .badge b{color:#fff;font-weight:600}
-  .proof .dot{color:#43506e}
+  /* ---------- Problem narrative (borrowed from homepage) ---------- */
+  .why{padding:64px 0 8px;text-align:center}
+  .why .eyebrow-dark{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+  .why h3{font-size:clamp(24px,3vw,32px);font-weight:700;letter-spacing:-.01em;margin:12px 0 10px}
+  .why .sub{color:var(--grey);max-width:600px;margin:0 auto;font-weight:300}
+  .pain{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:42px;text-align:left}
+  .pain .p{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:#fff}
+  .pain .p .tag{font-size:12.5px;font-weight:700;color:var(--navy);letter-spacing:.02em}
+  .pain .p p{font-size:13px;color:var(--grey);margin-top:8px;line-height:1.55}
 
   /* ---------- Section base ---------- */
   .section{padding:64px 0}
   .section h3{font-size:clamp(24px,3vw,32px);font-weight:700;text-align:center;letter-spacing:-.01em}
-  .section .sub{text-align:center;color:var(--grey);max-width:560px;margin:12px auto 0;font-weight:300}
+  .section .eyebrow-dark{display:block;text-align:center;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+  .section .sub{text-align:center;color:var(--grey);max-width:600px;margin:12px auto 0;font-weight:300}
 
   /* Capabilities */
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
@@ -106,7 +99,7 @@
   .feat h4{font-size:16px;font-weight:600;margin:14px 0 6px}
   .feat p{font-size:13.5px;color:var(--grey)}
 
-  /* Code proof (language breadth) */
+  /* Code proof */
   .code-wrap{max-width:900px;margin:44px auto 0;background:var(--code-bg);border-radius:14px;overflow:hidden;box-shadow:0 20px 50px rgba(10,20,45,.35)}
   .code-tabs{display:flex;gap:2px;background:#0a111c;padding:0 8px}
   .code-tabs span{padding:12px 16px;font-size:12.5px;color:#7c8aa6;font-family:'JetBrains Mono',monospace;border-bottom:2px solid transparent}
@@ -114,30 +107,45 @@
   pre{margin:0;padding:22px 24px;font-family:'JetBrains Mono',monospace;font-size:13px;line-height:1.7;color:#c9d3e0;overflow-x:auto}
   .c-com{color:#6cc04a}.c-kw{color:#4aa3ff}.c-str{color:#e0955e}.c-fn{color:#c792ea}.c-key{color:#8fd0ff}
 
-  /* FAQ (#5) */
+  /* FAQ */
   .faq{background:var(--bg-light)}
   .faq-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 40px;margin-top:40px;max-width:900px;margin-left:auto;margin-right:auto}
   .qa h4{font-size:15.5px;font-weight:600;color:var(--navy);margin-bottom:6px}
   .qa p{font-size:13.5px;color:var(--grey);line-height:1.55}
-  .qa a{color:var(--blue-2);text-decoration:underline}
 
   /* Secondary CTA */
   .cta-band{background:linear-gradient(120deg,#0a1020,#16314a);color:#fff;text-align:center;padding:54px 28px}
   .cta-band h3{font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.01em}
   .cta-band p{color:#bcd0ea;margin-top:10px;font-weight:300}
   .cta-band .price-note{font-size:12.5px;color:#8ea3c4;margin-top:8px}
-  .cta-band .price-note a{color:#9fc4ff;text-decoration:underline}
   .btn-cta{display:inline-block;margin-top:22px;background:var(--blue);color:#fff;border-radius:10px;padding:15px 30px;font-weight:600;font-size:16px}
   .btn-cta:hover{background:var(--blue-hover)}
 
   footer{background:#0a1020;color:#7c8aa6;font-size:12.5px;padding:26px 28px;text-align:center}
 
   @media (max-width:900px){
-    /* #6: on mobile, headline + value show BEFORE the form (natural source order, no reorder) */
     .hero-grid{grid-template-columns:1fr;gap:30px}
-    .steps .wrap,.grid,.faq-grid{grid-template-columns:1fr}
+    .pain{grid-template-columns:1fr 1fr}
+    .grid,.faq-grid{grid-template-columns:1fr}
+    .steps .wrap{grid-template-columns:1fr}
     .chips{margin-top:30px}
   }
+  @media (max-width:560px){ .pain{grid-template-columns:1fr} }
+
+  /* How it works */
+  .steps{background:var(--tint);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;padding:34px 28px}
+  .step{display:flex;gap:14px;align-items:flex-start}
+  .step .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+  .step h4{font-size:15px;font-weight:600}
+  .step p{font-size:13.5px;color:var(--grey)}
+
+  /* Proof strip */
+  .proof{background:var(--navy)}
+  .proof .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 26px;padding:20px 28px;color:#c8d3e6;font-size:13.5px;font-weight:500}
+  .proof .badge{display:inline-flex;align-items:center;gap:8px}
+  .proof .badge b{color:#fff;font-weight:600}
+  .proof .dot{color:#43506e}
 </style>
 </head>
 <body>
@@ -157,11 +165,10 @@
 <section class="hero">
   <div class="wrap">
     <div class="hero-grid">
-      <!-- LEFT: headline + value + code proof above the fold (#2) -->
       <div class="hero-left">
         <span class="eyebrow">PDF &amp; OCR · API + SDK</span>
         <h1>Stop building document infrastructure. <span class="accent">Start shipping.</span></h1>
-        <p class="lead">OCR, conversion, data extraction, and PDF manipulation through one API and SDK. Get a key and make your first call in minutes — no infrastructure to build.</p>
+        <p class="lead">Add OCR, conversion, data extraction, and PDF manipulation with a few lines of code — integrate in minutes, not months. No infrastructure to build or maintain.</p>
         <p class="trust-micro">The engine behind <b style="color:#dbe6f7">1 billion documents a month</b>. Now it's yours.</p>
         <div class="hero-code">
 <span class="c-com"># One call — OCR a document</span>
@@ -171,19 +178,18 @@ curl -X POST <span class="c-str">.../v1/ocr</span> \
         </div>
       </div>
 
-      <!-- RIGHT: form card -->
       <div class="card" id="form">
         <h2>Get your free API key</h2>
         <div class="free">2,500 free API calls · no credit card</div>
-        <div class="price-line">Free to start. Paid plans from $6,000/yr — <a href="#" target="_blank" rel="noopener">see pricing</a>.</div>
+        <div class="price-line">Free to start. Paid plans from $6,000/yr.</div>
 
         <div class="sso">
           <button type="button">
-            <svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.5 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.9a5 5 0 0 1-2.2 3.3v2.7h3.5c2-1.9 3.3-4.7 3.3-7.9z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.5-2.7c-1 .7-2.3 1-3.8 1-2.9 0-5.4-2-6.3-4.6H2v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.7 14c-.2-.7-.4-1.4-.4-2s.2-1.3.4-2V7.2H2A11 11 0 0 0 2 17z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3 .6 4.2 1.7l3.1-3.1A11 11 0 0 0 2 7.2L5.7 10c.9-2.6 3.4-4.6 6.3-4.6z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.5 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.9a5 5 0 0 1-2.2 3.3v2.7h3.5c2-1.9 3.3-4.7 3.3-7.9z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.5-2.7c-1 .7-2.3 1-3.8 1-2.9 0-5.4-2-6.3-4.6H2v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.7 14c-.2-.7-.4-1.4-.4-2s.2-1.3.4-2V7.2H2A11 11 0 0 0 2 17z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3 .6 4.2 1.7l3.1-3.1A11 11 0 0 0 2 7.2L5.7 10c.9-2.6 3.4-4.6 6.3-4.6z"/></svg>
             Google
           </button>
           <button type="button">
-            <svg viewBox="0 0 24 24"><path fill="#181717" d="M12 2A10 10 0 0 0 8.8 21.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.6 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#181717" d="M12 2A10 10 0 0 0 8.8 21.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.6 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
             GitHub
           </button>
         </div>
@@ -210,9 +216,8 @@ curl -X POST <span class="c-str">.../v1/ocr</span> \
         <button class="btn-primary" type="button">Create my API key →</button>
         <p class="postcta">You'll confirm your email, then land in your dashboard with a live key ready for your first call.</p>
 
-        <!-- #3: data handling promoted to a visible reassurance -->
         <div class="data-trust">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
           <span>Your files are processed over HTTPS and <b>deleted 10 minutes after processing</b> — never stored, never used for training.</span>
         </div>
 
@@ -221,7 +226,6 @@ curl -X POST <span class="c-str">.../v1/ocr</span> \
       </div>
     </div>
 
-    <!-- capability chips as a full-width strip (keyword presence per ad group) -->
     <div class="chips">
       <span class="chip"><i></i>OCR</span>
       <span class="chip"><i></i>PDF → JSON</span>
@@ -229,6 +233,21 @@ curl -X POST <span class="c-str">.../v1/ocr</span> \
       <span class="chip"><i></i>Merge &amp; split</span>
       <span class="chip"><i></i>Compress</span>
       <span class="chip"><i></i>Extract data</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHY / PROBLEM NARRATIVE (borrowed & tightened from homepage) -->
+<section class="why">
+  <div class="wrap">
+    <span class="eyebrow-dark">Why teams switch</span>
+    <h3>Documents crept into your roadmap</h3>
+    <p class="sub">What started as a feature became a system — with its own maintenance, vendors, and permanent engineering cost.</p>
+    <div class="pain">
+      <div class="p"><div class="tag">A 3–6 month detour</div><p>Pausing your roadmap to build document infrastructure was never the plan.</p></div>
+      <div class="p"><div class="tag">Constant tool sprawl</div><p>OCR, conversion, editing, signing — each its own integration and vendor to manage.</p></div>
+      <div class="p"><div class="tag">Permanent engineering cost</div><p>Two or three devs, indefinitely. Technical debt compounds; velocity drops.</p></div>
+      <div class="p"><div class="tag">You now own infrastructure</div><p>Every sprint spent on document edge cases is a sprint lost on your product.</p></div>
     </div>
   </div>
 </section>
@@ -245,8 +264,10 @@ curl -X POST <span class="c-str">.../v1/ocr</span> \
 <!-- PROOF STRIP  (TICKET FLAG: confirm certifications are current & substantiated before go-live) -->
 <section class="proof">
   <div class="wrap">
+    <span class="badge">Running in production every day</span><span class="dot">•</span>
     <span class="badge"><b>1B+</b> documents / month</span><span class="dot">•</span>
     <span class="badge"><b>10M+</b> users</span><span class="dot">•</span>
+    <span class="badge"><b>650k+</b> licenses / year</span><span class="dot">•</span>
     <span class="badge">ISO 27001</span><span class="dot">•</span>
     <span class="badge">SOC 2</span><span class="dot">•</span>
     <span class="badge">HIPAA</span><span class="dot">•</span>
@@ -254,35 +275,36 @@ curl -X POST <span class="c-str">.../v1/ocr</span> \
   </div>
 </section>
 
-<!-- CAPABILITIES -->
+<!-- CAPABILITIES (one-vendor framing + benefit-paired copy) -->
 <section class="section">
   <div class="wrap">
-    <h3>One API for the whole document pipeline</h3>
-    <p class="sub">The tasks developers actually search for — each a single call, each with an SDK if you'd rather run it in your own stack.</p>
+    <span class="eyebrow-dark">One integration</span>
+    <h3>Replace your patchwork of PDF libraries and vendors</h3>
+    <p class="sub">One integration — API, SDK, and web components — covering the whole document stack. 40+ features, one vendor, one contract.</p>
     <div class="grid">
       <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M20 8V6a2 2 0 0 0-2-2h-2M4 16v2a2 2 0 0 0 2 2h2M20 16v2a2 2 0 0 1-2 2h-2"/><line x1="4" y1="12" x2="20" y2="12"/></svg></div>
-        <h4>OCR</h4><p>Turn scanned PDFs and images into searchable, structured text.</p>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M20 8V6a2 2 0 0 0-2-2h-2M4 16v2a2 2 0 0 0 2 2h2M20 16v2a2 2 0 0 1-2 2h-2"/><line x1="4" y1="12" x2="20" y2="12"/></svg></div>
+        <h4>OCR</h4><p>Read scanned PDFs and images as searchable text — so your app handles documents it couldn't before.</p>
       </div>
       <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H7a2 2 0 0 0-2 2v3a2 2 0 0 1-2 2 2 2 0 0 1 2 2v3a2 2 0 0 0 2 2h1M16 4h1a2 2 0 0 1 2 2v3a2 2 0 0 0 2 2 2 2 0 0 0-2 2v3a2 2 0 0 1-2 2h-1"/></svg></div>
-        <h4>Extract to JSON</h4><p>Pull invoices, contracts, and form fields straight into structured data.</p>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H7a2 2 0 0 0-2 2v3a2 2 0 0 1-2 2 2 2 0 0 1 2 2v3a2 2 0 0 0 2 2h1M16 4h1a2 2 0 0 1 2 2v3a2 2 0 0 0 2 2 2 2 0 0 0-2 2v3a2 2 0 0 1-2 2h-1"/></svg></div>
+        <h4>Extract to JSON</h4><p>Skip the parsing code — get invoice, contract, and form fields back as structured data.</p>
       </div>
       <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12M13 6l3 3-3 3"/><path d="M20 15H8M11 12l-3 3 3 3"/></svg></div>
-        <h4>Convert</h4><p>PDF ↔ Word, Excel, HTML, PowerPoint, and image formats.</p>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12M13 6l3 3-3 3"/><path d="M20 15H8M11 12l-3 3 3 3"/></svg></div>
+        <h4>Convert</h4><p>PDF ↔ Word, Excel, HTML, PowerPoint — one call instead of a conversion library to maintain.</p>
       </div>
       <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4v4H5M15 4v4h4M9 20v-4H5M15 20v-4h4"/></svg></div>
-        <h4>Compress</h4><p>Shrink file size for storage and transfer without quality loss.</p>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v4H5M15 4v4h4M9 20v-4H5M15 20v-4h4"/></svg></div>
+        <h4>Compress</h4><p>Shrink files for storage and transfer without quality loss or homegrown tuning.</p>
       </div>
       <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M8.2 6.4h3.8a4 4 0 0 1 4 4M8.2 17.6h3.8a4 4 0 0 0 4-4"/></svg></div>
-        <h4>Merge &amp; split</h4><p>Combine, reorder, and split documents programmatically.</p>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M8.2 6.4h3.8a4 4 0 0 1 4 4M8.2 17.6h3.8a4 4 0 0 0 4-4"/></svg></div>
+        <h4>Merge &amp; split</h4><p>Combine, reorder, and split documents in code — no manual pipeline to babysit.</p>
       </div>
       <div class="feat">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
-        <h4>Edit &amp; annotate</h4><p>Fill forms, add signatures, watermarks, and protect PDFs.</p>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+        <h4>Edit &amp; annotate</h4><p>Fill forms, sign, watermark, and protect PDFs without stitching libraries together.</p>
       </div>
     </div>
 
@@ -303,7 +325,7 @@ curl -X POST <span class="c-str">https://api.developers.avanquest.com/v1/ocr</sp
   </div>
 </section>
 
-<!-- FAQ (#5) -->
+<!-- FAQ -->
 <section class="section faq">
   <div class="wrap">
     <h3>Developer questions, answered</h3>
@@ -312,7 +334,7 @@ curl -X POST <span class="c-str">https://api.developers.avanquest.com/v1/ocr</sp
       <div class="qa"><h4>What's in the free trial?</h4><p>2,500 API calls, no credit card, and every feature included — the same capabilities as paid plans, just capped on volume.</p></div>
       <div class="qa"><h4>Cloud API or Client SDK?</h4><p>Run it in our cloud with a single call, or embed the SDK directly in your own stack or on-prem environment. Same features, your choice of where it runs.</p></div>
       <div class="qa"><h4>Where does my data go?</h4><p>Files are sent over HTTPS, processed, and deleted 10 minutes after processing. They're never stored long-term or used to train anything.</p></div>
-      <div class="qa"><h4>How do I move to production?</h4><p>Keep the same key and upgrade when you're ready. Paid plans start at $6,000/yr; volume and SLA scale from there. <a href="#" target="_blank" rel="noopener">See pricing</a>.</p></div>
+      <div class="qa"><h4>How do I move to production?</h4><p>Keep the same key and upgrade when you're ready. Paid plans start at $6,000/yr, with volume and SLA scaling from there.</p></div>
       <div class="qa"><h4>How fast is first call to result?</h4><p>Create a key, confirm your email, and you're calling the API in minutes — no infrastructure, no sales call, no waiting on approval.</p></div>
     </div>
   </div>
@@ -322,12 +344,12 @@ curl -X POST <span class="c-str">https://api.developers.avanquest.com/v1/ocr</sp
 <section class="cta-band">
   <h3>Start with 2,500 free API calls</h3>
   <p>No credit card. Your key is live the moment you verify your email.</p>
-  <p class="price-note">Paid plans from $6,000/yr — <a href="#" target="_blank" rel="noopener">see pricing</a>.</p>
+  <p class="price-note">Paid plans from $6,000/yr.</p>
   <a href="#form" class="btn-cta">Get your API key →</a>
 </section>
 
 <footer>
-  Mockup v2 — Avanquest Engine paid-search landing page · brand-matched to developers.avanquest.com · not a live page
+  Mockup v3 — Avanquest Engine paid-search landing page · brand-matched to developers.avanquest.com · not a live page
 </footer>
 
 </body>
